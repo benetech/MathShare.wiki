@@ -1,5 +1,3 @@
-Welcome to the MathEditor wiki!
-
 # Quick QA checks that should be manually applied before deploying code to Staging:
 1. navigate to staging: https://matheditor-staging.diagramcenter.org/
 2. select a problem from the page (e.g., problem #2)
