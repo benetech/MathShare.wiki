@@ -1,4 +1,4 @@
-Below read aloud features are native to MathLive. We should consider simplify and enhancing later on, but wanted to make this available to students who might need them now.  
+The read aloud features below are native to MathLive. We should consider simplifying and enhancing the functions later on, but wanted to make this available to students who might need them now.  
 
 Windows
 * 'speakParent' (Ctrl-Alt-Up)
