@@ -8,8 +8,8 @@ Windows
 * 'speakSelection' (Ctrl-Alt-Shift-Down)
 
 Mac
-* 'speakParent' (Ctrl-Meta-Up)
-* 'speakGroup' (Ctrl-Meta-Down)
-* 'speakLeftSibling' (Ctrl-Meta-Left)
-* 'speakRightSibling' (Ctrl-Meta-Right)
-* 'speakSelection' (Ctrl-Meta-Shift-Down)
+* 'speakParent' (Ctrl-Command-Up)
+* 'speakGroup' (Ctrl-Command-Down)
+* 'speakLeftSibling' (Ctrl-Command-Left)
+* 'speakRightSibling' (Ctrl-Command-Right)
+* 'speakSelection' (Ctrl-Command-Shift-Down)
