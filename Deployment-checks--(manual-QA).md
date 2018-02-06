@@ -9,6 +9,6 @@ Significant changes made to QA:
 6. then use the trashcan to delete the last step in the history section, then try to "undo" to bring back the deleted step
 7. once the above is confirmed and working, notify the rest of the core team by email about the deployment 
 8. someone else (not the person who just checked in code) runs through steps 1-6 above, validating changes and reporting any new bugs that may have emerged
-**note: the entire sequence of steps 1-8 should be completed before another round of code is checked in** 
+9. If needed, request deployment to Staging (https://matheditor-staging.diagramcenter.org/) only after a second person has validated the code in QA
 
-If needed, request deployment to Staging (https://matheditor-staging.diagramcenter.org/) only after a second person has validated the code in QA
+**note: the entire sequence of steps 1-8 should be completed before another round of code is checked in** 
