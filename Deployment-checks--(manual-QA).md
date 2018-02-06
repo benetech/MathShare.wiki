@@ -11,5 +11,4 @@ Significant changes made to QA:
 8. someone else (not the person who just checked in code) runs through steps 1-6 above, validating changes and reporting any new bugs that may have emerged
 **note: the entire sequence of steps 1-8 should be completed before another round of code is checked in** 
 
-If a subsequent deployment to Staging required:
-9. after a second person has validated the code on QA, request deployment to staging: https://matheditor-staging.diagramcenter.org/ 
+If needed, request deployment to Staging (https://matheditor-staging.diagramcenter.org/) only after a second person has validated the code in QA
