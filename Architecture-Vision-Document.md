@@ -1,12 +1,15 @@
 **Summary**
+
 As we discussed on our initial call, US Privacy laws are very strict around student information handling. As a result, I think the safest path forward for our initial development is to work on an account-free system. I’m open to suggestions here, but here is my initial idea:
 
 **Proposed Model**
+
 For our initial prototype, I propose our system should utilize randomly generated resource URLs as a method to persist completed work on the system. For each saved entity, two links can be generated: a read-only link that allows anyone to view the work at the time the link is generated, and an edit link which allows anyone with the link to resume editing their work. 
 
 A platform like etherpad is an example of a system that uses randomly generated URLs for permissioning. I assume our system would want to create our randomly generated URLs using something like a SHA256 hash, but I’m open to whatever works (it just should not be easily guessed).
 
 **Approach**
+
 The first priority for the backend will be the ‘student’ view. This view starts as an essentially blank workbook for only a single math problem. The use case is as follows:
 
 * A student gets a math problem assignment from their teacher. This problem can come in any form: on paper worksheet, from a textbook, sent over a digital medium, written on the chalkboard, etc.
