@@ -1,31 +1,29 @@
-# Configuration variables - MathShareBackend
-
 The MathShare project contains a server side of the application. There is a possibility to set the configuration variables used in the backend application in order to adjust them to a software environment. This page presents the capabilities of MathShareBackend configuration
 
-## Environment
+# Environment
 MathShareBacked application is planned to work in the following enviroments:
 * local - for development purposes
 * test - for testing purposes
 * dockerized - for production purposes
 
-### Local environment 
+## Local environment 
 The local environment allows to conveniently develop the application. In this situation the parameters will be used from _application.yml_ file from the _classpath_:
 ```bash
 src/main/resources/application.yml
 ``` 
 
-### Test environment
+## Test environment
 The test environment allows to test the project functionalities using the separate parameters. In this situation the parameters will be used from _application.yml_ file from the test directory path:
 ```bash
 src/test/resources/application.yml
 ``` 
 
-### Dockerized environment
+## Dockerized environment
 The dockerized environment allows to use the application basing on Docker containers. In this situation the parameters will be used from global environments defined in docker-compose.yml file:
 
 TODO: update after docker support development
 
-## Parameters 
+# Parameters 
 The table describes the possible parameters. The parameter names are used in application.yml files and the related environmental names are used in a dockerized environment.
 
 
