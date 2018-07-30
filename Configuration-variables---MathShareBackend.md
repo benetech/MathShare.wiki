@@ -27,6 +27,8 @@ TODO: update after docker support development
 
 ## Parameters 
 The table describes the possible parameters. The parameter names are used in application.yml files and the related environmental names are used in a dockerized environment.
+
+
 | Parameter                                                        | Environmental name                                        | Default value                              | Description                                              |
 |------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------|----------------------------------------------------------|
 | spring.datasource.url                                            | SPRING_DATASOURCE_URL                                     | jdbc:postgresql://localhost:5432/mathshare | Database data source url                                 |
