@@ -31,11 +31,11 @@ The dockerized environment allows to use the application basing on Docker contai
 
 TODO: update after docker support development
 
-# Parameters 
+# Variables 
 The table describes the possible parameters. The parameter names are used in _application.yml_ files and the related environmental names are used in a dockerized environment - _docker-compose.yml_.
 
 
-| Parameter                                                        | Environmental name                                        | Default value                              | Description                                              |
+| Variable name                                                        | Environmental name                                        | Default value                              | Description                                              |
 |------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------|----------------------------------------------------------|
 | spring.datasource.url                                            | SPRING_DATASOURCE_URL                                     | jdbc:postgresql://localhost:5432/mathshare | Database data source url                                 |
 | spring.datasource.username                                       | SPRING_DATASOURCE_USERNAME                                | postgres                                   | Database username                                        |
