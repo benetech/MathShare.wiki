@@ -13,7 +13,7 @@ src/main/resources/application.yml
 ``` 
 A variable should follow the pattern:
 ```java
-variable: ${ENV_NAME:value}
+variableName: ${ENV_NAME:value}
 ``` 
 
 ## Test environment
@@ -23,7 +23,7 @@ src/test/resources/application.yml
 ``` 
 A variable should follow the pattern:
 ```java
-variable: value
+variableName: value
 ``` 
 
 ## Dockerized environment
