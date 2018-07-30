@@ -24,7 +24,7 @@ The dockerized environment allows to use the application basing on Docker contai
 TODO: update after docker support development
 
 # Parameters 
-The table describes the possible parameters. The parameter names are used in _application.yml_ files and the related environmental names are used in a dockerized environment.
+The table describes the possible parameters. The parameter names are used in _application.yml_ files and the related environmental names are used in a dockerized environment - _docker-compose.yml_.
 
 
 | Parameter                                                        | Environmental name                                        | Default value                              | Description                                              |
