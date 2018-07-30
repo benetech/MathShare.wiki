@@ -11,11 +11,19 @@ The local environment allows to conveniently develop the application. In this si
 ```bash
 src/main/resources/application.yml
 ``` 
+A variable should follow the pattern:
+```java
+variable: ${ENV_NAME:value}
+``` 
 
 ## Test environment
 The test environment allows to test the project functionalities using the separate parameters. In this situation the parameters will be used from _application.yml_ file from the test directory path:
 ```bash
 src/test/resources/application.yml
+``` 
+A variable should follow the pattern:
+```java
+variable: value
 ``` 
 
 ## Dockerized environment
