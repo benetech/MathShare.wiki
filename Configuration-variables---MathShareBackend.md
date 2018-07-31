@@ -34,6 +34,8 @@ TODO: update after docker support development
 # Variables 
 The table describes the possible parameters. The parameter names are used in _application.yml_ files and the related environmental names are used in a dockerized environment - _docker-compose.yml_.
 
+> Logging level - The possible values: ALL, DEBUG, ERROR, FATAL, INFO, OFF, TRACE, WARN. You can also specify a class name with package (logging.level.PACKAGE.CLASS) which the logs would concern.
+
 
 | Variable name                                                        | Environmental name                                        | Default value                              | Description                                              |
 |------------------------------------------------------------------|-----------------------------------------------------------|--------------------------------------------|----------------------------------------------------------|
@@ -42,6 +44,6 @@ The table describes the possible parameters. The parameter names are used in _ap
 | spring.datasource.password                                       | SPRING_DATASOURCE_PASSWORD                                | mysecretpassword                           | Database user password                                   |
 | spring.datasource.driverClassName                                | SPRING_DATASOURCE_DRIVERCLASSNAME                         | org.postgresql.Driver                      | Database driver class name                               |
 | spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation | JPA_PROPERTIES_HIBERNATE_JDBC_LOB_NON_CONTEXTUAL_CREATION | true                                       | Enabling/disabling non contextual creation for Hibernate |
-| logging.level.org.hibernate                                      | LOGGING_LEVEL_ORG_HIBERNATE                               | ERROR                                      | Hibernate logging level                                  |
+| logging.level.org.hibernate                                      | LOGGING_LEVEL_ORG_HIBERNATE                               | ERROR                                      | Hibernate logging level                                    |
 | logging.path                                                     | LOGGING_PATH                                              | logs                                       | Logging path (directory)                                 |
 | server.port                                                      | SERVER_PORT                                               | 8080                                       | Running server port                                      |
