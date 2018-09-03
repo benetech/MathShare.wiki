@@ -27,9 +27,9 @@ variableName: value
 ``` 
 
 ## Dockerized environment
-The dockerized environment allows to use the application basing on Docker containers. In this situation the parameters will be used from global environments defined in docker-compose.yml file:
+The dockerized environment allows to use the application basing on Docker containers. In this situation the parameters will be used from global environments defined in docker-compose.yml file. To get a Docker parameter name (_Environmental name_) and it's default value (_Default value_) see the table below.
 
-TODO: update after docker support development
+
 
 # Variables 
 The table describes the possible parameters. The parameter names are used in _application.yml_ files and the related environmental names are used in a dockerized environment - _docker-compose.yml_.
