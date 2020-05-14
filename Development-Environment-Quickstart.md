@@ -11,7 +11,9 @@
 
 ## Step 4: If a new version of Backend is required, run the following three commands
 `docker-compose -f docker-compose.pre_built.yml down`
+
 `docker-compose -f docker-compose.pre_built.yml pull`
+
 `docker-compose -f docker-compose.pre_built.yml up`
 
 
