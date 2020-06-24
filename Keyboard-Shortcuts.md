@@ -5,6 +5,7 @@
 * copy (control c)
 * paste (control v)
 * undo (control z)
+### Math editing field
 * speak "all", Mac (⌃⌘⇣)
 * speak "all",  Windows, Linux (⌃⌥⇣)
 * speak "selection", Windows, Linux (⌃⌥⇧.)
