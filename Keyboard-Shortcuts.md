@@ -5,6 +5,7 @@
 * copy (control c)
 * paste (control v)
 * undo (control z)
+
 ### Math editing field
 * speak "all", Mac (⌃⌘⇣)
 * speak "all",  Windows, Linux (⌃⌥⇣)
@@ -26,13 +27,14 @@
 * ⨉ (xx)
 * ➗(\div⏎)
 * = (=)
-* > (>)
+*`> (>)`
 * < (<)
 * ± (+-)
 * ≠ (!=)
 * ≤ (<=)
 * ≥ . (>=)
 * ≟ (?=)
+
 ### Notations
 * Fraction (/)
 * Superscript (^)
@@ -45,6 +47,7 @@
 * Absolute Value ||
 * Floor (\lfloor \rfloor)
 * Ceiling (\lceil \rceil)
+
 ### Geometry
 * Δ (\triangle⏎)
 * ∠ (\angle⏎)
