@@ -1,1 +1,52 @@
-coming soon
+## Edit
+* Cross out (Delete + Shift)
+* Cross out and replace (Ctrl + Delete + Shift)
+* Stack Below (Ctrl + Enter)
+* Text (\text)
+* Calculate (= + Ctrl)
+* Change color (None yet)
+## Operators
+* +(+)
+* -(-)
+* · (\codt⏎)
+* ⨉ (xx)
+* ➗(\div⏎)
+* = (=)
+* > (>)
+* < (<)
+* ± (+-)
+* ≠ (!=)
+* ≤ (<=)
+* ≥ . (>=)
+* ≟ (?=)
+## Notations
+* Fraction (/)
+* Superscript (^)
+* Subscript (_)
+* Square Root √ (sqrt)
+* Cube Root ∛ (cbrt)
+* General Root (root)
+* Parenthesis ( )
+* Square Brackets [ ]
+* Absolute Value ||
+* Floor (\lfloor \rfloor)
+* Ceiling (\lceil \rceil)
+## Geometry
+* Δ (\triangle⏎)
+* ∠ (\angle⏎)
+* congruent (\cong⏎)
+* ⟂ (\perp⏎)
+* ∥ (\parallel⏎)
+* ° (\degree⏎)
+𝝅 (pi⏎)
+## Other Keyboard Actions
+* speak "all", Mac (⌃⌘⇣)
+* speak "all",  Windows, Linux (⌃⌥⇣)
+* speak "selection", Windows, Linux (⌃⌥⇧.)
+* speak "selection", Mac (⌃⌘⇧.)
+* shift + enter to add a step
+* shift + backspace to delete a step
+* add step (shift enter)
+* copy (control c)
+* paste (control v)
+* undo (control z)
