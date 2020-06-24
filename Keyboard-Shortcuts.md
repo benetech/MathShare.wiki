@@ -7,10 +7,16 @@
 * undo (control z)
 
 ### Math editing field
-* speak "all", Mac (⌃⌘⇣)
+* speak "all", Mac, Control Commmand Down Arrow
 * speak "all",  Windows, Linux (⌃⌥⇣)
 * speak "selection", Windows, Linux (⌃⌥⇧.)
 * speak "selection", Mac ( ⌃ ⌘ ⇧ . )
+
+| Action  | Mac Keyboard Combination | Windows and Linux Keyboard Combination |
+| ------------- | ------------- | ------------- |
+| Speak "all"  | Control Command Down Arrow  | Control Option Down Arrow  |
+| speak "selection"  | Control Command Up Arrow Period  | Command Option Up Arrow Period  |
+
 
 ## Math Tool Shortcuts
 ### Edit
