@@ -1,11 +1,24 @@
-## Edit
+## General Keyboard Actions
+* shift + enter to add a step
+* shift + backspace to delete a step
+* add step (shift enter)
+* copy (control c)
+* paste (control v)
+* undo (control z)
+* speak "all", Mac (⌃⌘⇣)
+* speak "all",  Windows, Linux (⌃⌥⇣)
+* speak "selection", Windows, Linux (⌃⌥⇧.)
+* speak "selection", Mac (⌃⌘⇧.)
+
+## Math Tool Shortcuts
+### Edit
 * Cross out (Delete + Shift)
 * Cross out and replace (Ctrl + Delete + Shift)
 * Stack Below (Ctrl + Enter)
 * Text (\text)
 * Calculate (= + Ctrl)
 * Change color (None yet)
-## Operators
+### Operators
 * +(+)
 * -(-)
 * · (\codt⏎)
@@ -19,7 +32,7 @@
 * ≤ (<=)
 * ≥ . (>=)
 * ≟ (?=)
-## Notations
+### Notations
 * Fraction (/)
 * Superscript (^)
 * Subscript (_)
@@ -31,7 +44,7 @@
 * Absolute Value ||
 * Floor (\lfloor \rfloor)
 * Ceiling (\lceil \rceil)
-## Geometry
+### Geometry
 * Δ (\triangle⏎)
 * ∠ (\angle⏎)
 * congruent (\cong⏎)
@@ -39,14 +52,3 @@
 * ∥ (\parallel⏎)
 * ° (\degree⏎)
 𝝅 (pi⏎)
-## Other Keyboard Actions
-* speak "all", Mac (⌃⌘⇣)
-* speak "all",  Windows, Linux (⌃⌥⇣)
-* speak "selection", Windows, Linux (⌃⌥⇧.)
-* speak "selection", Mac (⌃⌘⇧.)
-* shift + enter to add a step
-* shift + backspace to delete a step
-* add step (shift enter)
-* copy (control c)
-* paste (control v)
-* undo (control z)
