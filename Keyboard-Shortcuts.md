@@ -10,7 +10,7 @@
 * speak "all", Mac (⌃⌘⇣)
 * speak "all",  Windows, Linux (⌃⌥⇣)
 * speak "selection", Windows, Linux (⌃⌥⇧.)
-* speak "selection", Mac (⌃⌘⇧.)
+* speak "selection", Mac ( ⌃ ⌘ ⇧ . )
 
 ## Math Tool Shortcuts
 ### Edit
