@@ -1,28 +1,21 @@
 ## General Keyboard Actions
-| Action | Combination |
-| ------------- | ------------- |
-| Add a step | SHIFT + ENTER |
-| Delete a step | SHIFT + BACKSPACE |
-| Copy | CTRL + C |
-| Paste | CTRL + V |
-| Undo | CTRL + Z |
-
-### Math editing field
-| Action  | Mac | Windows and Linux |
+| Action | Windows/Linux | Mac |
 | ------------- | ------------- | ------------- |
-| Speak "all"  | CTRL + CMD + DOWN ARROW  | CTRL + OPTN + DOWN ARROW  |
-| speak "selection"  | CTRL + CMD + UP ARROW + PERIOD  | CMD + OPTN + UP ARROW + PERIOD  |
-
+| Add a step | Shift + Enter | Shift + Enter |
+| Delete a step | Shift + Backspace | Shift + Backspace |
+| Copy | Control + C | Command + C | 
+| Paste | Control + V | Command + V | 
+| Undo | Control + Z | Command + Z |
 
 ## Math Tool Shortcuts
 ### Edit
 | Action | Combination |
 | ------------- | ------------- |
-| Cross out | DELETE + SHIFT |
-| Cross out and replace | CTRL + DELETE + SHIFT |
-| Stack Below | CTRL + ENTER |
+| Cross out | Delete + Shift |
+| Cross out and replace | Control + Delete + Shift |
+| Stack Below | Control + Enter |
 | Text | \text |
-| Calculate | = + CTRL |
+| Calculate | = + Control |
 | Change color | (None yet) |
 
 ### Operators
@@ -55,21 +48,33 @@
 | Square Brackets | [ ] |
 | Floor | (\lfloor \rfloor) |
 | Ceiling | (\lceil \rceil) |
-| Absolute Value | ![vertical bar, vertical bar](https://wikimedia.org/api/rest_v1/media/math/render/svg/e255cbbb457d7ea0755f9ef09aeaf29995e5d980)|
+| Absolute Value | \|\| |
 
 ### Geometry
 | Action | Combination |
 | ------------- | ------------- |
-| Delta (Δ) | \triangle⏎ |
-| Angle (∠) | \angle⏎  |
-| Congruent |  \cong⏎ |
-| Perpendicular (⟂) |  \perp⏎ |
-| Parallel (∥) | \parallel⏎ |
-| Degree (°) | \degree⏎ |
-| Pi (𝝅) | pi⏎ |
+| Delta (Δ) | \triangle + Enter |
+| Angle (∠) | \angle + Enter  |
+| Congruent |  \cong + Enter |
+| Perpendicular (⟂) |  \perp + Enter |
+| Parallel (∥) | \parallel + Enter |
+| Degree (°) | \degree + Enter |
+| Pi (𝝅) | pi + Enter |
 
-Abbreviations:
-* CTRL = Control
-* CMD = Command
-* OPTN = Option
-* RTN = Return
+## Speak Math Editor Content 
+
+### Speech Only 
+| Action  | Windows/Linux | Mac |
+| ------------- | ------------- | ------------- |
+| Speak all | Add windows | Control + Command + Down Arrow |
+| Speak selection | Add windows | Control + Command + Period |
+| Speak math left of cursor | Add windows | Control + Command + Left Arrow |
+| Speak math right of cursor | Add windows | Control + Command + Right Arrow |
+
+### Speech with Synchronized Highlighting
+| Action  | Windows/Linux | Mac |
+| ------------- | ------------- | ------------- |
+| Speak all (with highlighting) | Add windows | Shift + Control + Command + Down Arrow |
+| Speak selection (with highlighting) | Add windows | Shift + Control + Command + Period | 
+| Speak math left of cursor (with highlighting) | Add windows | Shift + Control + Command + Left Arrow |
+| Speak math right of cursor (with highlighting) | Add windows | Shift + Control + Command + Right Arrow | 
