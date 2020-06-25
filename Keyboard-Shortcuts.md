@@ -11,8 +11,8 @@
 ### Edit
 | Action | Combination |
 | ------------- | ------------- |
-| Cross out | Delete + Shift |
-| Cross out and replace | Control + Delete + Shift |
+| Cross out | Shift + Delete |
+| Cross out and replace | Shift + Control + Delete |
 | Stack Below | Control + Enter |
 | Text | \text |
 | Calculate | = + Control |
@@ -53,13 +53,13 @@
 ### Geometry
 | Action | Combination |
 | ------------- | ------------- |
-| Delta (Δ) | \triangle + Enter |
-| Angle (∠) | \angle + Enter  |
-| Congruent |  \cong + Enter |
-| Perpendicular (⟂) |  \perp + Enter |
-| Parallel (∥) | \parallel + Enter |
-| Degree (°) | \degree + Enter |
-| Pi (𝝅) | pi + Enter |
+| Delta (Δ) | \triangle, Enter |
+| Angle (∠) | \angle, Enter  |
+| Congruent |  \cong, Enter |
+| Perpendicular (⟂) |  \perp, Enter |
+| Parallel (∥) | \parallel, Enter |
+| Degree (°) | \degree, Enter |
+| Pi (𝝅) | pi, Enter |
 
 ## Speak Math Editor Content 
 
