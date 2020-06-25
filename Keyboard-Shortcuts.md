@@ -19,10 +19,10 @@
 | Action | Combination |
 | ------------- | ------------- |
 | Cross out | DELETE, SHIFT |
-| Cross out and replace | Ctrl + Delete + Shift |
-| Stack Below | Ctrl + Enter |
+| Cross out and replace | CTRL + DELETE + SHIFT |
+| Stack Below | CTRL + ENTER |
 | Text | \text |
-| Calculate | = + Ctrl |
+| Calculate | = + CTRL |
 | Change color | (None yet) |
 
 ### Operators
@@ -67,3 +67,9 @@
 | ∥ | \parallel⏎ |
 | ° | \degree⏎ |
 | 𝝅 | pi⏎ |
+
+Abbreviations:
+* CTRL = Control
+* CMD = Command
+* OPTN = Option
+* RTN = Return
