@@ -1,64 +1,69 @@
 ## General Keyboard Actions
-* shift + enter to add a step
-* shift + backspace to delete a step
-* add step (shift enter)
-* copy (control c)
-* paste (control v)
-* undo (control z)
+| Action | Combination |
+| ------------- | ------------- |
+| Add a step | SHIFT, ENTER |
+| Delete a step | SHIFT, BACKSPACE |
+| Copy | CTRL, C |
+| Paste | CTRL, V |
+| Undo | CTRL, Z |
 
 ### Math editing field
-* speak "all", Mac, Control Commmand Down Arrow
-* speak "all",  Windows, Linux (⌃⌥⇣)
-* speak "selection", Windows, Linux (⌃⌥⇧.)
-* speak "selection", Mac ( ⌃ ⌘ ⇧ . )
-
-| Action  | Mac Keyboard Combination | Windows and Linux Keyboard Combination |
+| Action  | Mac | Windows and Linux |
 | ------------- | ------------- | ------------- |
-| Speak "all"  | Control Command Down Arrow  | Control Option Down Arrow  |
-| speak "selection"  | Control Command Up Arrow Period  | Command Option Up Arrow Period  |
+| Speak "all"  | CTRL, CMD, DOWN ARROW  | CTRL, OPTN, DOWN ARROW  |
+| speak "selection"  | CTRL, CMD, UP ARROW, PERIOD  | CMD, OPTN, UP ARROW, PERIOD  |
 
 
 ## Math Tool Shortcuts
 ### Edit
-* Cross out (Delete + Shift)
-* Cross out and replace (Ctrl + Delete + Shift)
-* Stack Below (Ctrl + Enter)
-* Text (\text)
-* Calculate (= + Ctrl)
-* Change color (None yet)
+| Action | Combination |
+| ------------- | ------------- |
+| Cross out | DELETE, SHIFT |
+| Cross out and replace | Ctrl + Delete + Shift |
+| Stack Below | Ctrl + Enter |
+| Text | \text |
+| Calculate | = + Ctrl |
+| Change color | (None yet) |
+
 ### Operators
-* +(+)
-* -(-)
-* · (\codt⏎)
-* ⨉ (xx)
-* ➗(\div⏎)
-* = (=)
-* `> (>)`
-* < (<)
-* ± (+-)
-* ≠ (!=)
-* ≤ (<=)
-* ≥ . (>=)
-* ≟ (?=)
+| Action | Combination |
+| ------------- | ------------- |
+| + | + |
+| - | - |
+| · | \codt⏎ |
+| ⨉ | xx |
+| ➗ | \codt⏎ |
+| = | = |
+| > | > |
+| < | < |
+| ± | +- |
+| ≠ | != |
+| ≤ | <= |
+| ≥ | >= |
+| ≟ | ?= |
 
 ### Notations
-* Fraction (/)
-* Superscript (^)
-* Subscript (_)
-* Square Root √ (sqrt)
-* Cube Root ∛ (cbrt)
-* General Root (root)
-* Parenthesis ( )
-* Square Brackets [ ]
+| Action | Combination |
+| ------------- | ------------- |
+| Fraction | + |
+| Superscript | (^) |
+| Subscript | (_) |
+| Square Root √ | (sqrt) |
+| Cube Root ∛ | (cbrt) |
+| General Root | (root) |
+| Parenthesis | ( ) |
+| Square Brackets | [ ] |
+| Floor | (\lfloor \rfloor) |
+| Ceiling | (\lceil \rceil) |
 * Absolute Value ||
-* Floor (\lfloor \rfloor)
-* Ceiling (\lceil \rceil)
 
 ### Geometry
-* Δ (\triangle⏎)
-* ∠ (\angle⏎)
-* congruent (\cong⏎)
-* ⟂ (\perp⏎)
-* ∥ (\parallel⏎)
-* ° (\degree⏎)
-𝝅 (pi⏎)
+| Action | Combination |
+| ------------- | ------------- |
+| Δ | \triangle⏎ |
+| ∠ | \angle⏎  |
+| congruent |  \cong⏎ |
+| ⟂ |  \perp⏎ |
+| ∥ | \parallel⏎ |
+| ° | \degree⏎ |
+| 𝝅 | pi⏎ |
