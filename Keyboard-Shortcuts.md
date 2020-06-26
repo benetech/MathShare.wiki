@@ -15,7 +15,7 @@
 
 
 ## Speak Math Editor Content 
-MathLive native key bindings
+[MathLive native key bindings](https://mathlive.io/reference_shortcuts.html)
 
 ### Speech Only 
 | Action  | Windows/Linux | Mac |
