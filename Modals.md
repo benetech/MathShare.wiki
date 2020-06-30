@@ -4,6 +4,7 @@
 
 ## Code:
 Main file: https://github.com/benetech/MathShare/blob/development/src/components/ModalContainer/index.js
+
 Modal Directory: https://github.com/benetech/MathShare/tree/development/src/components/ModalContainer/components
 
 ## Usage / Quirks:
