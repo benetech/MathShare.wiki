@@ -18,7 +18,7 @@ react-aria-modal uses focus-trap (https://github.com/davidtheclark/focus-trap) l
 Code: https://github.com/benetech/MathShare/blob/development/src/components/ModalContainer/components/ConfirmationModal/index.js
 Shown when user tries to move away from current page when it has unsaved work.
 
-### 2. NewProblemSetShareModal
+### 2. New Problem Set Share Modal
 Code: https://github.com/benetech/MathShare/blob/development/src/components/ModalContainer/components/NewProblemSetShareModal/index.js
 This modal is deprecated, it was used to show share link of new problem set.
 
