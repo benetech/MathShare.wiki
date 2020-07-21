@@ -9,9 +9,9 @@
 | Cross Out | Shift + Delete | Shift + Fn + Delete |
 | *Cross Out and Replace | Ctrl + Shift + Delete | Control + Shift + Fn + Delete |
 | Stack Below | Ctrl + Enter | Control + Return |
-| *Calculate | Ctrl + Alt + Enter | Opt + Cmd + Return |
+| Calculate | Ctrl + Alt + Enter | Opt + Cmd + Return |
 
-*On Windows, conflicts with Chrome shortcuts ("clear browsing data" and zoom in) 
+*On Windows, conflicts with Chrome shortcuts ("clear browsing data") 
 
 
 ## Speak Math Editor Content 
