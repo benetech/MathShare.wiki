@@ -9,6 +9,10 @@
 7. Run `yarn install` in `automation` folder to install dependencies
 8. Run `element run test-case-1.ts` in `automation` folder to start automation
 
+## Environment Variables
+1. NODE_ENV - this has 'development' in local and 'production' in all deployed environments
+2. INTERCOM_APP_ID - Intercom App id
+
 
 # Backend [(Repo)](https://github.com/benetech/MathShareBackend)
 ## Steps to run backend
@@ -26,3 +30,19 @@
 2. Stop running docker containers using `docker-compose stop` or `docker-compose down`
 3. Run `docker volume rm mathsharebackend_db-data` to remove persisted data
 4. Run `docker-compose up` to start service again
+
+## Environment Variables
+1. SPRING_DATASOURCE_URL - JDBC connection string for postgres
+2. POSTGRES_PASSWORD - Postgres password
+3. POSTGRES_USER - Postgres user
+4. POSTGRES_DB - Postgres database
+5. WATSON_API_KEY - IBM watson API key, used for Speech2Text
+6. GATEWAY_BASE_URL - API base url for gateway
+7. CORS_ORIGIN - Base URL of the frontend app (this prevents other external web-apps from calling API)
+8. DATABASE_URL - Postgres DB url
+9. NODE_ENV - this has 'development' in local and 'production' in all deployed environments
+10. SESSION_SECRET - used for encrypting session as well as for admin api requests
+11. GOOGLE_ID - Google App Id (Used for login in passport js)
+12. GOOGLE_SECRET- Google App Secret (Used for login in passport js)
+13. AZURE_ID - Azure App Id (Used for login in passport js)
+14. AZURE_SECRET - Azure App Secret (Used for login in passport js)
