@@ -15,9 +15,9 @@ Technology Stack
 * Sample development environment easy to spin up using Docker Compose
 
 # Architecture Diagram
-![Backend Acrhictecture Overview](https://raw.githubusercontent.com/benetech/MathShare/master/docs/backend-arch/MathShare_basic_arch.png)
+![Backend Acrhictecture Overview](https://raw.githubusercontent.com/benetech/MathShare/oldversion/docs/backend-arch/MathShare_basic_arch.png)
 # Database Schema
-![Database Schema Diagram](https://raw.githubusercontent.com/benetech/MathShare/master/docs/backend-arch/database_schema.png)
+![Database Schema Diagram](https://raw.githubusercontent.com/benetech/MathShare/oldversion/docs/backend-arch/database_schema.png)
 
 * Each solution revision and step keeps track of its updated version using the replaced_by field.
 Solution steps can be marked as deleted, the entire solution cannot be deleted.
